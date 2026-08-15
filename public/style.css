@@ -1,0 +1,211 @@
+:root {
+  --bg: #f3efe7;
+  --surface: #fffdf8;
+  --surface-2: #ebe5da;
+  --text: #1f2a24;
+  --muted: #66706a;
+  --border: #d5cec2;
+  --accent: #2f6b4f;
+  --accent-dark: #214f3b;
+  --shadow: 0 10px 30px rgba(38, 48, 42, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 64px 28px 80px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: 42px;
+  margin: 0 0 8px;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 22px;
+}
+
+h3 {
+  margin-bottom: 14px;
+  font-size: 14px;
+  color: var(--accent-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+main > p {
+  margin-top: 0;
+  color: var(--muted);
+  font-size: 18px;
+  max-width: 620px;
+}
+
+section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 28px;
+  margin-top: 28px;
+  box-shadow: var(--shadow);
+}
+
+#connect-button {
+  margin: 22px 0 8px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background: var(--accent);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#connect-button:hover {
+  background: var(--accent-dark);
+}
+
+#connect-button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+#status {
+  min-height: 24px;
+  color: var(--muted);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+#company-info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 24px;
+}
+
+#company-info p {
+  margin: 0;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--surface-2);
+}
+
+/* Directory + employee details side-by-side */
+
+#employee-workspace {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+#directory-section,
+#employee-section {
+  margin-top: 28px;
+}
+
+#employee-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#employee-list button {
+  width: 100%;
+  text-align: left;
+  padding: 13px 15px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #faf7f1;
+  color: var(--text);
+  cursor: pointer;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 15px;
+  transition:
+    transform 0.15s ease,
+    border-color 0.15s ease,
+    background 0.15s ease;
+}
+
+#employee-list button:hover {
+  border-color: var(--accent);
+  background: #f4efe6;
+  transform: translateY(-1px);
+}
+
+#employee-list button:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+#employee-section {
+  border-left: 5px solid var(--accent);
+}
+
+#employee-section > div + div {
+  margin-top: 30px;
+}
+
+#individual-info,
+#employment-info {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+#individual-info p,
+#employment-info p {
+  margin: 0;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--surface-2);
+}
+
+strong {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--text);
+}
+
+@media (max-width: 800px) {
+  main {
+    padding: 36px 18px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  #company-info {
+    grid-template-columns: 1fr;
+  }
+
+  #employee-workspace {
+    grid-template-columns: 1fr;
+  }
+
+  #directory-section,
+  #employee-section {
+    margin-top: 20px;
+  }
+}
+
+#employee-list button.selected {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Finch Employee Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main>
+    <h1>Finch Employee Explorer</h1>
+    <p>Explore company and employee data through the Finch API.</p>
+
+    <button id="connect-button">Connect HR Provider</button>
+
+    <p id="status"></p>
+
+    <section id="company-section" hidden>
+      <h2>Company</h2>
+      <div id="company-info"></div>
+    </section>
+
+    <div id="employee-workspace">
+
+  <section id="directory-section" hidden>
+    <h2>Employee Directory</h2>
+    <div id="employee-list"></div>
+  </section>
+
+  <section id="employee-section" hidden>
+    <h2>Employee Details</h2>
+
+    <div>
+      <h3>Individual Information</h3>
+      <div id="individual-info"></div>
+    </div>
+
+    <div>
+      <h3>Employment Information</h3>
+      <div id="employment-info"></div>
+    </div>
+  </section>
+
+</div>
+        <h3>Individual Information</h3>
+        <div id="individual-info"></div>
+      </div>
+
+      <div>
+        <h3>Employment Information</h3>
+        <div id="employment-info"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
