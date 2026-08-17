@@ -19,6 +19,8 @@ The app connects to Finch Sandbox, allows a user to select an HR provider, and d
 
 ## Setup
 
+Prerequisite: A Finch Sandbox application with a valid Client ID and Client Secret is required to complete the Finch Connect flow.
+
 ### 1. Clone the repository
 
 ```bash
