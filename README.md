@@ -1,4 +1,4 @@
-# Finch Employee Explorer
+# HR Employee Explorer
 
 A small web application built for the Finch Developer Success Engineering technical challenge.
 
